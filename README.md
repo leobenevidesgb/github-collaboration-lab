@@ -58,4 +58,4 @@ maintaining a linear commit history.
 GitHub allows reviewers to suggest changes directly
 within a pull request.
 
-Suggested changes can be applied by the pull request author.
+Suggested changes can be applied directly, creating a commit that credits both contributors.
