@@ -52,3 +52,10 @@ Combines multiple commits into a single commit.
 
 Replays individual commits onto the target branch,
 maintaining a linear commit history.
+
+## Code Review Suggestions
+
+GitHub allows reviewers to suggest changes directly
+within a pull request.
+
+Suggested changes can be applied by the pull request author.
