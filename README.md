@@ -32,3 +32,5 @@ Co-authored-by trailer.
 
 - Attribute all actual contributors.
 - Use email addresses associated with GitHub accounts.
+- Preserve commit signatures.
+- Integrate collaborative changes through pull requests.
