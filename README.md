@@ -34,3 +34,21 @@ Co-authored-by trailer.
 - Use email addresses associated with GitHub accounts.
 - Preserve commit signatures.
 - Integrate collaborative changes through pull requests.
+
+## Merge Strategies
+
+GitHub supports different strategies for integrating
+pull requests into the target branch.
+
+### Merge Commit
+
+Preserves individual commits and creates a merge commit.
+
+### Squash and Merge
+
+Combines multiple commits into a single commit.
+
+### Rebase and Merge
+
+Replays individual commits onto the target branch,
+maintaining a linear commit history.
