@@ -16,3 +16,9 @@ A sandbox for experimenting with GitHub collaboration workflows.
 3. Open a pull request.
 4. Review the proposed changes when required.
 5. Merge and clean up the feature branch.
+
+## Pull Request Reviews
+
+- Review requests notify designated collaborators.
+- Reviews may be optional or required by repository rules.
+- Required reviews must be completed before merging.
