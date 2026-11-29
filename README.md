@@ -22,3 +22,15 @@ A sandbox for experimenting with GitHub collaboration workflows.
 - Review requests notify designated collaborators.
 - Reviews may be optional or required by repository rules.
 - Required reviews must be completed before merging.
+
+## Commit Co-authorship
+
+GitHub supports collaborative commits through the
+Co-authored-by trailer.
+
+### Best Practices
+
+- Attribute all actual contributors.
+- Use email addresses associated with GitHub accounts.
+- Preserve commit signatures.
+- Integrate collaborative changes through pull requests.
