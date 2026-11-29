@@ -8,3 +8,11 @@ A sandbox for experimenting with GitHub collaboration workflows.
 - Practice branch management.
 - Understand pull request workflows.
 - Validate commit authorship and signing.
+
+## Collaboration Workflow
+
+1. Create a feature branch.
+2. Implement and commit changes.
+3. Open a pull request.
+4. Review the proposed changes when required.
+5. Merge and clean up the feature branch.
